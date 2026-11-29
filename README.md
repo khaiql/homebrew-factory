@@ -1,11 +1,9 @@
 # Homebrew tap for Herdr Software Factory
 
-Use a GitHub account with access to this tap and the
-[release repository](https://github.com/khaiql/herdr-software-factory).
-Configure an SSH key for GitHub and sign in with GitHub CLI (`gh auth login`).
+Install the prebuilt Factory bundle for macOS or Linux with Homebrew.
 
 ```sh
-brew tap khaiql/factory git@github.com:khaiql/homebrew-factory.git
+brew tap khaiql/factory
 brew install --cask khaiql/factory/factory
 factory --version
 ```
@@ -17,3 +15,7 @@ and retry. See [Apple's instructions](https://support.apple.com/en-us/102445).
 Run `factory install` on machines that use Herdr to run workers. This links
 the installed bundle into Herdr. Re-run it after upgrading because Herdr
 registers the bundle's versioned path.
+
+For manual installation, download the archive for your platform and
+`checksums.txt` from [GitHub Releases](https://github.com/khaiql/homebrew-factory/releases).
+Installation and usage guides are included in each bundle.
