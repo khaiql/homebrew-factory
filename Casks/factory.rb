@@ -2,11 +2,11 @@ cask "factory" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.2.2"
-  sha256 arm:          "2e7aec6022532ae512cae828703e943d117259a50188fe13cfdf132adffe5819",
-         intel:        "847efbf24b21df0b0ba43f0b594db587518d40058941343fa396961b81a67b2b",
-         arm64_linux:  "777bbbede37b66fee12056a3e59614404924bc3fbbdb4c2378eaa3970789ab0e",
-         x86_64_linux: "951a14981d661b9bc8c35a62ca214145063f3142892110ae632b3bd5f948b6cc"
+  version "0.2.3"
+  sha256 arm:          "06f3f672bec9604005058187e578f9f60f0ed4ff9d7241c3b5f146c497d2634f",
+         intel:        "15f4802a23c4aeade5f9fadb3d1ad8bb456ca7f06e3847404154abc088b584f1",
+         arm64_linux:  "8dfe2fa44128387ed4fda5b253ecc341bcfef3860ac81f70230bce68131b44cd",
+         x86_64_linux: "087dbf984b0f45396cf92d8caf6c41665133b1bc2901aa397cba5659273c2412"
 
   url "https://github.com/khaiql/homebrew-factory/releases/download/v#{version}/factory_#{version}_#{os}_#{arch}.tar.gz"
   name "Herdr Software Factory"
